@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.langsmith
+.DS_Store
+
+*.log
+.pending_delete/
+.agents*
+.langgraph_api*
+notebooks/results/
+.ipynb_checkpoints/
+
+tunnel.md

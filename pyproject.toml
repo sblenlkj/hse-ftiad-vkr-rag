@@ -1,0 +1,34 @@
+[project]
+name = "vkr-searcher"
+version = "0.1.0"
+description = "HSE VKR RAG assistants with GigaChat embeddings and LangGraph"
+readme = "README.md"
+authors = [{ name = "blenlkj", email = "sblenlkj@gmail.com" }]
+requires-python = ">=3.12"
+dependencies = [
+    "requests>=2.31,<3",
+    "beautifulsoup4>=4.12,<5",
+    "chromadb>=1.5,<2",
+    "langchain>=1,<2",
+    "langchain-gigachat>=0.5.1,<1",
+    "langgraph>=1,<2",
+    "langgraph-cli[inmem]>=0.4,<1",
+    "pydantic-settings>=2,<3",
+    "tavily-python>=0.7,<1",
+    "python-dotenv>=1,<2",
+    "pymorphy3>=2.0,<3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<10",
+]
+
+[project.scripts]
+vkr-searcher = "vkr_searcher.entrypoints.parser_run:main"
+vkr-index = "vkr_searcher.entrypoints.index_run:main"
+vkr-index-questions = "vkr_searcher.entrypoints.questions_index_run:main"
+
+[build-system]
+requires = ["uv_build>=0.12.11,<0.13.0"]
+build-backend = "uv_build"

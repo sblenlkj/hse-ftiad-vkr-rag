@@ -1,0 +1,2 @@
+"""HSE FinTech thesis collector."""
+

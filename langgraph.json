@@ -1,0 +1,15 @@
+{
+  "dependencies": [
+    "."
+  ],
+  "graphs": {
+    "only_llm": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_simple",
+    "web": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_web",
+    "sparse_rag": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_sparse_rag",
+    "semantic_rag": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_simple_rag",
+    "semantic_hype_rag": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_semantic_hype_rag",
+    "hybrid_semantic_rag": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_hybrid_rag",
+    "hybrid_hype_rag": "./src/vkr_searcher/entrypoints/langgraph_agent.py:agent_hype_rag"
+  },
+  "env": ".env.langsmith"
+}
